@@ -4,4 +4,4 @@ This wiki will detail the details about our game!
 
 We will build our game in Unity, a game engine!
 
-Currently we in pre-alpha phase! We are learning how to use git!
+Currently we are in pre-alpha phase! We are learning how to use git!
