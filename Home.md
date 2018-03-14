@@ -7,4 +7,4 @@ We will build our game in Unity, a game engine!
 Currently we are in pre-alpha phase! We are learning how to use git!
 
 
-**Version: 04b1364**
+**Version: 04b1364 - 3/14/2018**
