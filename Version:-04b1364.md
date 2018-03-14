@@ -1,6 +1,6 @@
 3/14/2018
 
-Changelog:
+**Changelog:**
 
 We added a player character with movement and camera controls.
 
